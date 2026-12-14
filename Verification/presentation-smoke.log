@@ -1,0 +1,1 @@
+Presentation logic smoke: 23 review scenarios, 1806 paint calls at 1024x720, 1280x800, 1920x1080; no exceptions. This does not validate GPU pixels/audio.

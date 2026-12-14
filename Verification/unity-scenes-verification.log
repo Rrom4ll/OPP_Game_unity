@@ -1,0 +1,6 @@
+meshPreparedScenarios: 23
+maxBatches: 3638
+maxVertices: 21944
+gameOverAndRestart: true
+frame: 507
+note: Mesh preparation; GPU captures are checked separately.

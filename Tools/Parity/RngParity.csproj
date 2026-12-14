@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="RngParity.cs" />
+    <Compile Include="ArtParity.cs" />
+    <Compile Include="FontParity.cs" />
+    <Compile Include="../../Assets/SunkenWard/Core/Util/JavaRandom.cs" Link="JavaRandom.cs" />
+    <Compile Include="../../Assets/SunkenWard/Presentation/Render/AsciiArt.cs" Link="AsciiArt.cs" />
+    <Compile Include="../../Assets/SunkenWard/Presentation/Render/RoleAsciiArt.cs" Link="RoleAsciiArt.cs" />
+    <Compile Include="../../Assets/SunkenWard/Presentation/Gfx/SwGeom.cs" Link="SwGeom.cs" />
+    <Compile Include="../../Assets/SunkenWard/Presentation/Gfx/SwColor.cs" Link="SwColor.cs" />
+    <Compile Include="../../Assets/SunkenWard/Presentation/Gfx/JavaLayoutFontMeasurer.cs" Link="JavaLayoutFontMeasurer.cs" />
+  </ItemGroup>
+</Project>

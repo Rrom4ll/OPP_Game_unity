@@ -1,0 +1,914 @@
+[
+  {
+    "Path": "src\\Main.java",
+    "SHA256": "FDE00322E80AFA6C8FF5E9E5FE285B0E09734982A4FA7CD5DAFA527404312BFC"
+  },
+  {
+    "Path": "src\\dungeon\\Main.java",
+    "SHA256": "7C9C08FF24424010895CF52AFD56B3D19544E7B6572A6FB5E939AF21370981AC"
+  },
+  {
+    "Path": "src\\dungeon\\cli\\Renderer.java",
+    "SHA256": "D57FB818D6DC8EA02DACCC81C96C0CA953D4FB0CC7AB80B6B14A120215CBABCC"
+  },
+  {
+    "Path": "src\\dungeon\\cli\\RenderSize.java",
+    "SHA256": "6E125E027F98A543E3A260EC6D2B5C93715EB266F51059A46433F64D0326059B"
+  },
+  {
+    "Path": "src\\dungeon\\cli\\SpriteLibrary.java",
+    "SHA256": "29923FCE2B4BFCA3BE60134E544AA04C0A11F06DF97F0D9D9D4DD48F9D49B348"
+  },
+  {
+    "Path": "src\\dungeon\\cli\\TerminalDisplay.java",
+    "SHA256": "FECF7905977255B6F0A9214C25A54ABE8DC25A0EA8663071ECBF0DF3AB3741DB"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\Enemy.java",
+    "SHA256": "AF81B2F1E82209E926440DD4731DD6A0F650DCD517DDC3E3DBF7CAE28331E7EF"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyAiConfig.java",
+    "SHA256": "D466B5796762F2097DABB13A6C28918F8CC919294051E4F4BBDFBD76106803C9"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyArchetype.java",
+    "SHA256": "9DCAEB42C3B4D2D2DF746F97F29790DF64800D241E1BC7EDB69F2F72593EF1C0"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyBehavior.java",
+    "SHA256": "D301FE025273CBFFEBD3A4A96F42D14AF217DC3E3A7DFA74C544553F4240CFC4"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyCatalog.java",
+    "SHA256": "3A2A5CB75207239822B148673FBBC69F771DF6644AB1F4C73ACBC06708F8FBFC"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyIntent.java",
+    "SHA256": "854586C6AEC30D1556B8AEE6581437FC7BEB909222557DB6BD5E1DB4F15FEC5E"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyPathfinder.java",
+    "SHA256": "78015776A260B2C9923B4C607535BFF0139209F6FC2C8C1C186458658EFECFC7"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyTurnContext.java",
+    "SHA256": "6FC734AC91B45EA2C5A0BE24FDBE5B7B10EDAF871C1C0E2D6C84076F6D43CD31"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyTurnEvent.java",
+    "SHA256": "23327520F37FE656D71F4E5D8BB01F6233FDF9383D79EA165508F65C696F2519"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\EnemyTurnScheduler.java",
+    "SHA256": "30DA703BD0306F713176AC9363FC3D04FF5E6E1E6CCD2EAB3225337EF66F3B4E"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\GuardBehavior.java",
+    "SHA256": "37962E2A8693F9CF6ED1C5E2F8E11BC0BD2F25326CB087DD922D4CE1FB3FBAC4"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\PursuerBehavior.java",
+    "SHA256": "0E92F6C1E702A2553F22CD26A2816A592212741C1FCF97E2BAF86DB99EE065F4"
+  },
+  {
+    "Path": "src\\dungeon\\enemy\\RoleBehavior.java",
+    "SHA256": "A18E6A42CCDC9F48906F804CBD390C1E44FBE5FC331581E2A5FF6B1B9ACBD3AB"
+  },
+  {
+    "Path": "src\\dungeon\\game\\AccessoryEffects.java",
+    "SHA256": "D898273B746F10E01259EB4EA94C01C4989BCB683AF7C80B92AE7C0268875D03"
+  },
+  {
+    "Path": "src\\dungeon\\game\\AdventurerClass.java",
+    "SHA256": "04570F2C1FBB9A3059230FDB9A20F660E57C80BCF6FBECBD6603A2D27BD68702"
+  },
+  {
+    "Path": "src\\dungeon\\game\\Game.java",
+    "SHA256": "429778220FC81703D39E27E84507EAF1FA3CBC59803F56555E77F727259B5F4B"
+  },
+  {
+    "Path": "src\\dungeon\\game\\GameMode.java",
+    "SHA256": "B330CF9107D1A46D261BC56EED0B21411C51D00A8CA39FC56348A8AA92404685"
+  },
+  {
+    "Path": "src\\dungeon\\game\\InventoryDecision.java",
+    "SHA256": "83C2B5A6E8555F62CCED772D4D379855DF76E1CD1DF4AFA74E4A5092724E14DA"
+  },
+  {
+    "Path": "src\\dungeon\\game\\InventoryPolicy.java",
+    "SHA256": "D6579D66803D47C8709A9BDAABC324B835CA71BC7BD23EF2FC96F5A9F8D6F797"
+  },
+  {
+    "Path": "src\\dungeon\\game\\Mastery.java",
+    "SHA256": "87E2921E5F7AC3BE80F5A3A033CD1E657DB3FC68C9F6BB48901B1F97F2531594"
+  },
+  {
+    "Path": "src\\dungeon\\game\\Player.java",
+    "SHA256": "384AC7CF5277DF5C5FC90EBCF1CD7CDF41E1E3EB744EEBB968626A4D3705E256"
+  },
+  {
+    "Path": "src\\dungeon\\game\\ProjectileShot.java",
+    "SHA256": "52ED8E5CEBF9BABADC0F5265A255008738B1A7CA45267BD346B8081F9221D4C8"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Accessory.java",
+    "SHA256": "2077C388122E8BB9692F0EDCB324DB6D8D13791A00E38F02164FFC763AC9F754"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Ammunition.java",
+    "SHA256": "D54C7BB6ECFF3AC3A358D4C974A9267F841E50EF363CBB0FA6188643EF89BB18"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Antidote.java",
+    "SHA256": "499C4A3D8566E6FB60CBD4A258A458E21ECEEE4ED0756896AC7A00EFB0D227C3"
+  },
+  {
+    "Path": "src\\dungeon\\item\\ArcheryWeapon.java",
+    "SHA256": "F555BBD270B5BE6AEF1688BB23A6DF3ADCE195C99D1E1EB99D7149057B9CF873"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Armor.java",
+    "SHA256": "454EA6006EE294E750490947C95181D1EDD6BC223F44FF09591BE5321C03D50D"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Bomb.java",
+    "SHA256": "AB46C1A157BE10D3E968537BBDDA36FECEA5C64D4733FDE58A5075C5C6373D7F"
+  },
+  {
+    "Path": "src\\dungeon\\item\\EquipmentCatalog.java",
+    "SHA256": "DB28B8CE4FE6B4B6E140785F0A8A9387975F96B0B96FFB4468F4EFD5670372DC"
+  },
+  {
+    "Path": "src\\dungeon\\item\\EquipmentSlot.java",
+    "SHA256": "22B315D1BF3AB5D87526D7835E0B2B6D01DA5C331567E68B80D04BDC6C99AE1B"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Firearm.java",
+    "SHA256": "54E93547C313148DEAA68C0F8CC35A7B4B26060B72EB26094281A28E5224239F"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Item.java",
+    "SHA256": "BC63209B065761C08D30BFEFC71801C17F520812BD2FFBB34AC65E5631E3BEA1"
+  },
+  {
+    "Path": "src\\dungeon\\item\\ItemDefinition.java",
+    "SHA256": "C1F154CCC1A1AB54591B3B4374F830C266F086FA4556AA717E6E85324E523239"
+  },
+  {
+    "Path": "src\\dungeon\\item\\KeyItem.java",
+    "SHA256": "C409B82341B64B2F6A93821950B8784DA1A982F3DBC2C94613B405066A4374F9"
+  },
+  {
+    "Path": "src\\dungeon\\item\\ManaPotion.java",
+    "SHA256": "119DD5C71E2D39C284C4AFB64E4E570554FB50635AA93541E6A6F70F4364676C"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Potion.java",
+    "SHA256": "85ABDA2801B47E75686D1FA6FED12C8787C5857FDAB719A6F7973243FAF120F3"
+  },
+  {
+    "Path": "src\\dungeon\\item\\RangedWeapon.java",
+    "SHA256": "474F02F7EB810EF126B314E966533C1936F70231A3D5C608F249F9699EEF4FCF"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Revolver.java",
+    "SHA256": "A2DE8EAD4F16CC68C5554BD79161721D17AEB139C0E369BAE0E65428236D94BD"
+  },
+  {
+    "Path": "src\\dungeon\\item\\SniperRifle.java",
+    "SHA256": "E580BC5E9064F0B62BE99BEC517E046C95A05B673615531D551FC9A95FC9F239"
+  },
+  {
+    "Path": "src\\dungeon\\item\\Weapon.java",
+    "SHA256": "99B038D09360A17CB3B2E32B08B0488F013BB8EA079F3ED208CF2D2E16A79D69"
+  },
+  {
+    "Path": "src\\dungeon\\item\\WeaponTrait.java",
+    "SHA256": "C7B543C9207EED3EFE65DEDB7B62B8D66E490260A4B363CB273EB3F8A40403E9"
+  },
+  {
+    "Path": "src\\dungeon\\review\\ReviewScenarios.java",
+    "SHA256": "AD46960210BD716B7C2FC07E53E138686DB460D9756D911CB315BFD7054526DC"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\CapacityRewardDefinition.java",
+    "SHA256": "82D302B07A11E7228AFADB5E6C821E82B6F4E58DEA630C8D8C8503CDCC7ED440"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\ConfiguredRarityPolicy.java",
+    "SHA256": "765D039CFFA3E3C51D07D22993EE8A5DE5D924108B1BB150AD227D63D05B8204"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\EquipmentRewardCard.java",
+    "SHA256": "A9D103C77EDF0943558F69BFA6169192EFD42947C3C447B09A0105D259279A02"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\EquipmentRewardDefinition.java",
+    "SHA256": "04DE1ED0A480359D0BF8EBF7972C30D3743E8EA833F838B748C4BE4F051A704B"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\LevelRarityPolicy.java",
+    "SHA256": "3E1A56CDB23E0FA672FF17FD59E66AC7CFABAF3958571B5C381C3B32C9189E42"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\MasteryRewardCard.java",
+    "SHA256": "748C3C57476A830954C5E9962290B68DEF3674446C9229BA09F6E4D85A467D5A"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RarityPolicy.java",
+    "SHA256": "C946095C0480F9FD9E7B533B67B1F4A3BCE8393F9EBE31FBFC9950D162D3D57C"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardCard.java",
+    "SHA256": "E29BD15755EE8199071F481205838D901410FB77FA24AEF394BC64E3A471C10A"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardCatalog.java",
+    "SHA256": "F70A04DC133C265D6ECF9E1D4094B2291BF3E1F395FDA0972FEBD01A2E299A9D"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardCategory.java",
+    "SHA256": "BFFCE732F1725280C9F2E2848AA5B41BB56E0904C2F2F40FFE87E3C35E6E54CB"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardConfig.java",
+    "SHA256": "51C5FABB3727FF3E1A8B4999C39271A5D3243D0AA64B8551A35D2B9521E57FC4"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardDefinition.java",
+    "SHA256": "76F6F400E18BC9E8364C4D36EF92E96121FE01D1D1B5323451C02E32D6B00770"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardGenerator.java",
+    "SHA256": "B0DBAD85BA16D01E9601C71CECA68EF927CD6B8B35E3BA6392048421C609740C"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardOffer.java",
+    "SHA256": "34AC8E3FF8C66CE50F6A58D69B654ED9954767D805E57DE85EDC5B6044D05E2A"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardPreview.java",
+    "SHA256": "3FD984003EA37927B6F7801AE114229118F642A3780C2B4B476A7073748A6C09"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardQualityTier.java",
+    "SHA256": "6A22409980CB855440016948FDEA596FB160A8CA4C97C8F0AA35E0D542D5208B"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardRarity.java",
+    "SHA256": "4D1D56B5A65DA87E209DE9B82319A23FCD6BE03CF34DC6A5B3948FD976B28DF6"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RewardSource.java",
+    "SHA256": "DEA7782DCF01B550241CAE1451E5EF664CD4542D5ABE389E58C27C67C7068336"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\RiskRewardConfig.java",
+    "SHA256": "EC601294E0A8455E5644A87111B130B9E4B8DFC2C1715FD19E587305C976A589"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\SkillRewardCard.java",
+    "SHA256": "53FA6F62D0652815C58CC99A6BF764E3EBDA8CC2793F448EBCA6E238FC82F182"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\SkillRewardDefinition.java",
+    "SHA256": "7E16710838868823F75E84C581F0DF1A675798D1BA37A2792F5D24C9EC5C39B9"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\SkillSlotRewardDefinition.java",
+    "SHA256": "930EDD58214141A5731E4C054EF09E3D7B0E71395A6D2FC5F297919A4DA100C1"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\StatusRewardCard.java",
+    "SHA256": "B413DE0ED659F88D7721FB45F793EFAFF938F10EB573AAE5662F55C87CC26FDA"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\StatusRewardDefinition.java",
+    "SHA256": "1852EDB3BE66633A70BAB6415A21DD7655F5D1BC9EA9C1135E48BA6706FDC4CD"
+  },
+  {
+    "Path": "src\\dungeon\\reward\\StatusStatType.java",
+    "SHA256": "C5E442FD9C5F110FE20D72498FCF6A523B534B063B60075BA150F73E44004FCC"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\AttackBoostSkill.java",
+    "SHA256": "4C56D6723E29C59604CEF748F19464B206AFC92D68CD370EDDBBE94F33255A8F"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\PendingSkillEffect.java",
+    "SHA256": "39FBE97A8D44E8C17AB2B95781FDC17BC5EED73585730C71A9CB8E0A31EA203F"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\Skill.java",
+    "SHA256": "2D014DAF518B7F5A8750A1F0F70BEB6888C50951895DDE14DF1CF3E00D69317F"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\SkillCatalog.java",
+    "SHA256": "CE4190C04CF2F072ED7582D8B1C6A3AEDDC15C8CEDBF0375AFA5091AB3D38A33"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\SkillLoadout.java",
+    "SHA256": "3FC75FC86DBAE190D552ABDF1691271437BBF6927E97209CAC279855CB24F0BE"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\SkillPoolType.java",
+    "SHA256": "CFAFACA2A8E58A5C0A94843D12BEB9819403FFD64602A17060D77A3629E757F0"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\SkillProgress.java",
+    "SHA256": "C17C202EC6A88F5F15E6AC0E3294FBB698E208D3F6A7A49326F8F792525E77F6"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\SkillRegistry.java",
+    "SHA256": "41B481DAEE89ADB0E31BC97EE9CA8C1B18DA3B9559EBF21A82BF07BC881E010A"
+  },
+  {
+    "Path": "src\\dungeon\\skill\\TacticalSkill.java",
+    "SHA256": "25BF2FF78562CC7D7AEEA1717DF8A1E598D80B9182D849819A90D84504A8B7A9"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\ActionOutcome.java",
+    "SHA256": "B4A71E0F3A54496F783CB3AE0234691C8715BD3A482523F53F976A2516E251B3"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\GameAnimator.java",
+    "SHA256": "930396ABAD6C1F351C0E8CB06C94B6A7F6B8A10995E065872E73414C6F59046F"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\GameController.java",
+    "SHA256": "52CA6F97BCA34ADFEC5E27F5A3A429EBF82D21AA281785D09E996F7E8C1EF910"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\GamePanel.java",
+    "SHA256": "9255993FE29143267A044F0883E8D72CD10ACB89F47A17A00939DE8661F7B640"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\GameWindow.java",
+    "SHA256": "766637AFBC615204B364F0B6EFDC441AE9311612EFDC2D0E4CDF75FE4B62E49E"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\MessageFeed.java",
+    "SHA256": "AA8A032382E612458B42CE01BF5B0F4346D9E690B0AA331FD63143E1EFA67D98"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\OverlayMode.java",
+    "SHA256": "F96DC6906A10637A155878ADA169F2D3258B4B3BF01BCE242F5CC3512538ADE9"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\ReviewScenarioLauncherMain.java",
+    "SHA256": "A31037428833B849695A21B592C1872CC23AE4354390297B6094DDAE76C90CBF"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\RewardUiState.java",
+    "SHA256": "052ED0DDBCFEC1730801306379C4DF54F13C00F23C75908FB20752A713400C32"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\SkillStatusView.java",
+    "SHA256": "83D01CDE734D177BA886EA2C7EC56C9DC72015823BEEB5C4F8CB191D8615FC4C"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\SwingMain.java",
+    "SHA256": "A7BBE85538FF53FAC11CB5BB14390B06B0DFA8AA816AC65DE4FEC5CAF59E0C58"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\audio\\ActionSoundPolicy.java",
+    "SHA256": "565261BE4B71B8F9685FAC8F554AD6C41353191C83DB6F6AC1446B6232EAA2D9"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\audio\\AudioSettings.java",
+    "SHA256": "D9FFBDD3FEF9062F7F2A3C764333CCC4F6101F019953BA85240BA6520D7E5143"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\audio\\SoundManager.java",
+    "SHA256": "0783CD59860143FDE129CFC74986D979CD13323B242DD2DDD80BD7425D2CD925"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\menu\\ClassSelectionPanel.java",
+    "SHA256": "DEB294EFF28A68EC245CA9EB2706F1682E46210DE3F51A2F2C48833E1582B149"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\menu\\MainMenuPanel.java",
+    "SHA256": "1B7BF5DDC803F0BCFA0B2DBBF581C72E1AA436DC6A00C59A5CB5BFC326547640"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\menu\\MenuBackdrop.java",
+    "SHA256": "9BF8441F4DE1F8D5F70E2A3DF748E3A2A412F497221ECC153AFD716195D5F986"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\menu\\SettingsDialog.java",
+    "SHA256": "22D68FC15631C5CAFF999DEB655109CBF7CECF139204D543D0D88CF38F25F77F"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\AsciiArt.java",
+    "SHA256": "13192E0549B5314DF24820BE65BDEAA0898722807034EBEB6B67176EA7A014F4"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\BossIntroRenderer.java",
+    "SHA256": "7997B56A79F569E911A07C20372214FB2D7E15189C1ED371D595EBA36422C49B"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\CharacterRenderer.java",
+    "SHA256": "C318201F8817B9ACEC90D2364C82425007D1968BCE22301ADF26A4627E828962"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\FirearmView.java",
+    "SHA256": "16B25BEAD3CCC8E78BDD84CA446057FA7003896BEF0E5A188E05CA5427A137DC"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\FusionRenderer.java",
+    "SHA256": "50BC85FBFC957FF9088E0C412561287DCDBD331AC01824260E67BE5AC9410884"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\InventoryChoiceRenderer.java",
+    "SHA256": "29E7A26775532929ACAD65CB590E5502A65F268AD95D9685F1B57BB427A0F883"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\ItemArtCatalog.java",
+    "SHA256": "6391B6A2A13EF5493DFBE3CD0A26E8825D76178B28CDB7D59F43F8FBE52A298A"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\ItemArtPainter.java",
+    "SHA256": "B9835900B730FB80FE30A395AD2D6CFE39EC93436470F35756AE9AC51A10A280"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\MerchantRenderer.java",
+    "SHA256": "52D129BA468C0530D8673B7AA8A45448F54769B5F1B6148AF2018E356AF7D9CD"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\OverlayRenderer.java",
+    "SHA256": "B864CEEB9CB37307CAD8A2E5542783FDC93902FF9AE769454A823AA8C62A27F6"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\Presentation.java",
+    "SHA256": "621865509574C50ABB876ECAB23C49A45034B8193B3C4E7D7248253842521B6E"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\RarityStyle.java",
+    "SHA256": "F6272936E63DFEF2989ACEC43FFC381068CE32F57699A1837562BF40347F8A5A"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\RewardOverlayRenderer.java",
+    "SHA256": "64F587CCFF0FDD64C6F92CC27F30B896E57165D9925CF3252B1BCC2ADCFD6334"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\RoleAsciiArt.java",
+    "SHA256": "676E4B8B613BD57E0874B04A5243A19F5A8DECED580EA314B968AD0D4B1FD0B9"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\ScenePalette.java",
+    "SHA256": "19D1F6B68E2931A103A8112F9AA21D5653448952F5660A2B78E72AF4958AD264"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\SceneRenderer.java",
+    "SHA256": "C61E6907C1CC585EDAC9838F5D4AC77E87119C73D31EAB25DD525406759913E9"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\UiTheme.java",
+    "SHA256": "652D13B26DC055C08CED95C385EED642202FAF68CBFDA652688E6752FD611040"
+  },
+  {
+    "Path": "src\\dungeon\\swing\\render\\WallTorch.java",
+    "SHA256": "0BEF5E76282098B5E6323C4B3B99434E2405B5698673A0E044262DC61C22451F"
+  },
+  {
+    "Path": "src\\dungeon\\trade\\FusionTable.java",
+    "SHA256": "173EBAC0921C848BC248C1F643743C9B3FE627ACD3C8CD183EE35770720AC311"
+  },
+  {
+    "Path": "src\\dungeon\\trade\\Merchant.java",
+    "SHA256": "C51A2DEC8E9CB65C09251BD407DBCC75763D905CCAFEB735CF931A1A00787E16"
+  },
+  {
+    "Path": "src\\dungeon\\world\\Chest.java",
+    "SHA256": "846F2E87C116AC67AC7C18C18E7D38B9135C8B8E59BE7B2488A1F031E690B40C"
+  },
+  {
+    "Path": "src\\dungeon\\world\\ChestRiskType.java",
+    "SHA256": "36DBC4F14EBA9556E3F89EDC1119DABD1E4FB3A5D1A2C4338DE58CE96E389DF2"
+  },
+  {
+    "Path": "src\\dungeon\\world\\ChestType.java",
+    "SHA256": "F8F7351C495FA7DED1E97CAB2D835A6D5D46FB103DA1D41D5D6547A68C488B1C"
+  },
+  {
+    "Path": "src\\dungeon\\world\\CompactFloorGenerator.java",
+    "SHA256": "8F79AB484C6100667922663E662D2BBE8799A0B187A9DAE5B083CE294A7F3BAD"
+  },
+  {
+    "Path": "src\\dungeon\\world\\CurseCostType.java",
+    "SHA256": "B18FB20CF98CBA2EF5647E0F14734BB1036CCE2C1164E3DF8BCD9DD035FCFCFB"
+  },
+  {
+    "Path": "src\\dungeon\\world\\CurseSpec.java",
+    "SHA256": "C98070229E76EB9E532CC9986866AEEF503CC9DE06C4C8F5B72B0E06E079B2CB"
+  },
+  {
+    "Path": "src\\dungeon\\world\\Direction.java",
+    "SHA256": "567C12CD5B7A9D87E68CAFDBA0B0C7CAA879039BE538681D494D28437D906F06"
+  },
+  {
+    "Path": "src\\dungeon\\world\\Door.java",
+    "SHA256": "9208603DA3D50392719FFB6CF07584669B9FF3C657908BB3648FFDB1119602FC"
+  },
+  {
+    "Path": "src\\dungeon\\world\\DragonArena.java",
+    "SHA256": "65DBB4403468D8ABBFBD2BFAFC51D4FA6978F55BC259E56D7DA8B0D890BD9C67"
+  },
+  {
+    "Path": "src\\dungeon\\world\\DungeonBiome.java",
+    "SHA256": "1795832AA9C28F7EF23538FE15DCB9276085D8CEDB14C1ADBE720295B418FD2F"
+  },
+  {
+    "Path": "src\\dungeon\\world\\DungeonGenerationConfig.java",
+    "SHA256": "04A761AB45CF42150DC60AD9EF003E86E4C492C0774AA312576B06F0E423577F"
+  },
+  {
+    "Path": "src\\dungeon\\world\\DungeonMap.java",
+    "SHA256": "626F1C13DE241C0646E73318BF8DB9BD6C3F834A1C6DDCF7EBEAC1D22BE9484C"
+  },
+  {
+    "Path": "src\\dungeon\\world\\DungeonMapFactory.java",
+    "SHA256": "4A41BB8BEA04C48AB8581DE72DE5736A38EE5613D3F2E9248CD7FF529F9A48C6"
+  },
+  {
+    "Path": "src\\dungeon\\world\\DungeonSizePreset.java",
+    "SHA256": "2908BDF36ECA721E05330F2AD3D2038E119DCFEB60C9E4232A9C6DD61482B808"
+  },
+  {
+    "Path": "src\\dungeon\\world\\DungeonValidationResult.java",
+    "SHA256": "DF51BB28FF6649660FB7FB8B0E52F80DC5AD976DD0B8D019C2714154EFF34A91"
+  },
+  {
+    "Path": "src\\dungeon\\world\\DungeonValidator.java",
+    "SHA256": "6DEDE16E865E23A1C48C6C3B609270750D067CDE7B9AB8C89CC9A87D1A5F2BD0"
+  },
+  {
+    "Path": "src\\dungeon\\world\\FixedFloor1MapFactory.java",
+    "SHA256": "37C9F56C3BA408E81FD26121806E09220F16A99B919B73B7669AEE3C1BCFED15"
+  },
+  {
+    "Path": "src\\dungeon\\world\\FloorPlan.java",
+    "SHA256": "94B8E569FAB55620F9DA720B7F38FB8FFBB64658A5DC7A6AB29C2D0A1B5AE13C"
+  },
+  {
+    "Path": "src\\dungeon\\world\\FloorValidator.java",
+    "SHA256": "CD4FF8D562CEF6B549497BA517130A4BA5AB6535A492FAA543A7780149623F69"
+  },
+  {
+    "Path": "src\\dungeon\\world\\GroveTerrain.java",
+    "SHA256": "85F19F2488AA276A9826CACC89481984ED5EBD8E73D44FD469A5658736F02B88"
+  },
+  {
+    "Path": "src\\dungeon\\world\\ProceduralDungeonGenerator.java",
+    "SHA256": "FAFC4E5C31C8F94B1B242ADAE24987484727777FF095D5B2E88195EDBAFF3CCF"
+  },
+  {
+    "Path": "src\\dungeon\\world\\RiskPrompt.java",
+    "SHA256": "99C71ED85F9C2FDC19ACA5D80FE9F8B5ADC39DEAA4F50D3D9DADADE30DA9DE98"
+  },
+  {
+    "Path": "src\\dungeon\\world\\RunFloorFactory.java",
+    "SHA256": "E3AA98F51AF80AFC9B6B56DC8424225C49EADDE7FFBC9907249A34101123E642"
+  },
+  {
+    "Path": "src\\dungeon\\world\\SeedCode.java",
+    "SHA256": "036829025CF66AFA1890FC2F59033D083987046675E49BFBE4DC1AC40F74AF0D"
+  },
+  {
+    "Path": "src\\dungeon\\world\\TreantArena.java",
+    "SHA256": "A7625EE3EDFBE93B8E50DDF77F1268D6EAC75C33CA29DA3A9ADD75011D8CD2D3"
+  },
+  {
+    "Path": "src\\dungeon\\world\\WardenArena.java",
+    "SHA256": "7FD05ED292590681EB6C70CCFF05A685FBC8F3E6E72E9FFFB3885E0AB11C33B5"
+  },
+  {
+    "Path": "src\\dungeon\\world\\WardLayout.java",
+    "SHA256": "4737136AF1F8FBE223CFAEB6E0376642374EA86DCA0B27DCB6AA1865088705E9"
+  },
+  {
+    "Path": "resources\\art\\held\\revolver-aim.txt",
+    "SHA256": "595A30CAC80C51F3178297A55227D3CB3255819200E7C287E0A4F481A79A15D0"
+  },
+  {
+    "Path": "resources\\art\\held\\revolver-open.txt",
+    "SHA256": "E8B514324B40A4A753804A1D02FF1DF01450AC7BE207405C9BEEE0F31D7D3550"
+  },
+  {
+    "Path": "resources\\art\\held\\revolver-ready.txt",
+    "SHA256": "FAA81A3A3BEDD0C5220F0A2B927F1B052485B9B6B7B87FE47C7DCAF6FE1BC4D0"
+  },
+  {
+    "Path": "resources\\art\\held\\rifle-aim.txt",
+    "SHA256": "D7E4572E01E1C0BF888BFD815285C9E3501E97BBDB2E58B094FEC618ABA7848F"
+  },
+  {
+    "Path": "resources\\art\\held\\rifle-open.txt",
+    "SHA256": "9A98565B23E3F9AA9E903DCCF9C85D71FBF76EF962A1A3057771C93E35B9C370"
+  },
+  {
+    "Path": "resources\\art\\held\\rifle-ready.txt",
+    "SHA256": "CEC14DB7D5D0040BF2A02F016548E9CB29BFA848E25366430E596D96369D22A1"
+  },
+  {
+    "Path": "resources\\art\\items\\antidote.txt",
+    "SHA256": "C99D15AFB2A55DA091FEBBBC617C56CA2A578EFD389D1DF301073FE582DDEAEB"
+  },
+  {
+    "Path": "resources\\art\\items\\arrow.txt",
+    "SHA256": "9567009456FE78FEC70DB429C59D3E0E6ECD5BEBC97DD1C8903956FD80F01309"
+  },
+  {
+    "Path": "resources\\art\\items\\bolt.txt",
+    "SHA256": "66D4C07FC7627687C0938907D56D551143E380A9EBA7A3AFBB4108A436CB6C1E"
+  },
+  {
+    "Path": "resources\\art\\items\\bomb.txt",
+    "SHA256": "DB98F05F8951CDAC5C0A16049166C9926315CD43D9866C6B9830E731A43A44BA"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_anchor.txt",
+    "SHA256": "0B475304D2927B49F635E0EAAC4B76C222CED1325359E3A76CEF1A2D3642B439"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_ash.txt",
+    "SHA256": "091C1D4619F52EC02534B8BBFCE5128447EE6696802183BCD96418C44F7B973B"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_bell.txt",
+    "SHA256": "9D92CC763AE5294EE9BF4432A5A0DA5751DFD8EAF71F65B0FDD4C4555BAFD531"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_briar.txt",
+    "SHA256": "3B36E8A720DEA845AF75436C6068FAE3280930FB22E93BA051B6181945891749"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_cinder.txt",
+    "SHA256": "C7E51AB58D6714F87BC930241D45B94A9CDF62D4D99E276B391902BA004F9C81"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_echo.txt",
+    "SHA256": "41C79DF71930DBE83A2370A9FFCA4074641F60A1D178428309A55D8F61CDF627"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_ember.txt",
+    "SHA256": "8C13BD0D7D6A36A1673116B6ECEF1262CAE5983F2E02934055E3059F2F3DCD13"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_oath.txt",
+    "SHA256": "BFAFA29532E7BE8A74D83C4AC43078378324F3AA557F40A720B23B1ABFBDB1DE"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_prism.txt",
+    "SHA256": "42F97E5D025B9AF1F5E736CAE27C7BDC77629D98BA69A03A2E2770B04FCEF901"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_root.txt",
+    "SHA256": "11591C41D9AC20CDE658E86F063F2A6BA59783A70FA50504CEFCD687F2CDA248"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_slip.txt",
+    "SHA256": "0B20C1B9DD0566F6631B03EA9364FB997DDAE3A10F7FBFFF70AEE559DC3E9D4E"
+  },
+  {
+    "Path": "resources\\art\\items\\charm_vow.txt",
+    "SHA256": "DD54B2FD24201D35E4D2C089BE71262E22E4D7A15AEF4DC9080EAFC754245333"
+  },
+  {
+    "Path": "resources\\art\\items\\dart.txt",
+    "SHA256": "C50718CBD24F25B657D7432BAB93F1C73FBCA1088214E6785825A344D29127A0"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_axe.txt",
+    "SHA256": "BC5815261370B7ECD0C20C947FC754FB2CBD6527F087FD675B5B686B94C8380F"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_bulwark_mail.txt",
+    "SHA256": "F669C782AEFA1658FD10F0B8F8DCDFDC764ECDB669645A6AF99BDA217A011A4B"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_cloth.txt",
+    "SHA256": "5051EAF66EAA5F93FB3DF2786E0424779B182BF31B098D06A4C8E1D3A23DCFBA"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_crossbow.txt",
+    "SHA256": "C07A0EFA0F77AB68E5C6B2BD5ACA513CE008B17454841C03F98BBB96D5AB41CF"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_dagger.txt",
+    "SHA256": "F46476C9650FD4A53EFE7053F707C6E47880B88E1AA16B30D63186A9A44BF6B5"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_iron_sword.txt",
+    "SHA256": "49D3675640BD1D4D647C2709D3CDDAEFBF81638F39EF9FA219785156C8CF3BC8"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_leather_armor.txt",
+    "SHA256": "2D684CA9F58E672FA8CE7EC99E9830B87B9C49C76F3FB9D5F764E3C0DF50069A"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_plate.txt",
+    "SHA256": "395677AB6D3BAEBD6846FCC8FB75E405FEC0A4DD17A0F05F7B9725C8B0F98028"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_revolver.txt",
+    "SHA256": "7EFD22B7EBEC4FEF8D8CD3EC0749C4CEB6C2894CC245931E4B78FF8EDE861C35"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_scout_leathers.txt",
+    "SHA256": "F040976B3512E2748A0AE003AEC6A4FBB6888839BF319F6DC13E19AF9EDB5B3F"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_short_bow.txt",
+    "SHA256": "F24D2F59A4CD2BC533DF546472D8F18E68032B604B97D5709185C4D5BDA97C24"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_sniper_rifle.txt",
+    "SHA256": "EC17286677BB87894DAEAE77F85D4EA828A82E2C0D3DEF6446C1D99CD7BEC3A3"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_spear.txt",
+    "SHA256": "DC613ACAEF203C4365D2F961DC97DB3EF145FFC22A89E31529B374440EB19777"
+  },
+  {
+    "Path": "resources\\art\\items\\equip_staff.txt",
+    "SHA256": "77A52A8EE397386AC1E8B3E32C9124624C1F6B8E9A98E3B5C9CE254439CBBCBC"
+  },
+  {
+    "Path": "resources\\art\\items\\held_nocked_bow.txt",
+    "SHA256": "B2083CEC93D8166A1DF249DDB25C6C5F1ADAB66B3D386E4C4EC4D996225E208A"
+  },
+  {
+    "Path": "resources\\art\\items\\key_copper.txt",
+    "SHA256": "518799312827A1A93385AF698F01B0FF6D7D21B9B5420A8B3B4EF6DEBFC989FD"
+  },
+  {
+    "Path": "resources\\art\\items\\key_iron.txt",
+    "SHA256": "0ADBB9F95D06158F9F92E3AEEAE72959A12EC660DFE904F16B8DE4B6531A7C02"
+  },
+  {
+    "Path": "resources\\art\\items\\key_silver.txt",
+    "SHA256": "A9A3DB4981ABEF496D791F8EAE994E88AA60AD36EEC5CC14AD3214BEEB4BC183"
+  },
+  {
+    "Path": "resources\\art\\items\\potion_healing.txt",
+    "SHA256": "E5CDD7EB1D0BD10702B26C198F05331E92D7A8970F72F26CC62912D9C964B8F3"
+  },
+  {
+    "Path": "resources\\art\\items\\potion_mana.txt",
+    "SHA256": "C5F03F095B1C0E66A576DF4467EBE4B5DF6894205498C08B134DFE9AC45DEDD9"
+  },
+  {
+    "Path": "resources\\art\\items\\round.txt",
+    "SHA256": "8A688C8F47B66D372670DDE33B97EB9B4B0E2F89ED4DC18C2211F32542956142"
+  },
+  {
+    "Path": "resources\\audio\\ambience.wav",
+    "SHA256": "9F83D0A49EAFA40C68C3AC86902748972B1C407ABE514C4F2F1312C4420DD353"
+  },
+  {
+    "Path": "resources\\audio\\bossfight.wav",
+    "SHA256": "48D3CC59C112C72547860FB1ADD3780CDFCB3EA1062EFDC239A35D671EBE098B"
+  },
+  {
+    "Path": "resources\\audio\\bow.wav",
+    "SHA256": "94D1BD4B048D6A67FD02B84CEE4E92201911F2142778E767C95ED9530A8DDD5F"
+  },
+  {
+    "Path": "resources\\audio\\brace.wav",
+    "SHA256": "FFAD70AC52246771AB61C2A62EC02AF4B673B7C716BF9F439B3127A83A501057"
+  },
+  {
+    "Path": "resources\\audio\\buy.wav",
+    "SHA256": "C2B0E355F141A6AA6C79CEFCB53A35120D41873264728E7C2AD5340436FBCDB0"
+  },
+  {
+    "Path": "resources\\audio\\chest-unlock.wav",
+    "SHA256": "E8CCBE4FA84F30619EC47B72EF0D0EF365D26F7FEEC5B0D18D772BDF7337BB41"
+  },
+  {
+    "Path": "resources\\audio\\cleave.wav",
+    "SHA256": "B2F1685A7FB53BCB0516D1C11C413ACA883A0DFF40213CC9371CEBE97B4676EC"
+  },
+  {
+    "Path": "resources\\audio\\crossbow.wav",
+    "SHA256": "4EDE9A9709022CCDDF61A68C7EEAE41AB589C7B6268E3DE3E359051ECC8B9586"
+  },
+  {
+    "Path": "resources\\audio\\dart.wav",
+    "SHA256": "E3B88E062671D10017A087C8F87F9065B845ABF987897476E2BEFE90B8CBF994"
+  },
+  {
+    "Path": "resources\\audio\\defeat.wav",
+    "SHA256": "AE09F66BE88D4EE107D561EE70096A8C524A5D61BC21F459D15B030B3D2A2C08"
+  },
+  {
+    "Path": "resources\\audio\\door.wav",
+    "SHA256": "4B281935A414AEA6F6B6AA1BDCCD3C41E1866B18DC3765B05E97FD22BD247D3F"
+  },
+  {
+    "Path": "resources\\audio\\dragon-attack.wav",
+    "SHA256": "839E321602C8DB78980C38CAF8CF200ED9A5DB3AE01488433DFE010AC649EB54"
+  },
+  {
+    "Path": "resources\\audio\\dragon-hurt.wav",
+    "SHA256": "97FF98C235F1A3FF6107B3F917ACAC8C0963DBCDCC3CB54840C62DAD8FE54863"
+  },
+  {
+    "Path": "resources\\audio\\enemy-hit.wav",
+    "SHA256": "8AB148422BB695CC731C12B84E0D295AFE49516E2076C4B8BB3AF4F20E5F64FB"
+  },
+  {
+    "Path": "resources\\audio\\fire-bolt.wav",
+    "SHA256": "000392FADD3856853B830BFD369EA3120D647E61D4B6EC5F510025ACC47514FC"
+  },
+  {
+    "Path": "resources\\audio\\frost-bind.wav",
+    "SHA256": "2E58A2D90F85E816F99E278D801C8A2F5F4311C01574821D23A398C092064EC5"
+  },
+  {
+    "Path": "resources\\audio\\level-up.wav",
+    "SHA256": "C2C54AE7A0362D2A8AA07524CEA74A5F3FB5DE41D2AA56CBF2884CE6AE8F68F1"
+  },
+  {
+    "Path": "resources\\audio\\life-drain.wav",
+    "SHA256": "65F937D1394CD0953693C4E151CDBFAA5BA9D0A9C5F3B129A1EAC244933068A1"
+  },
+  {
+    "Path": "resources\\audio\\pickup.wav",
+    "SHA256": "61DB552289FD0B1D0F6AA5EFE5B03757439A7513559EE6068FA5161950C44823"
+  },
+  {
+    "Path": "resources\\audio\\player-hurt.wav",
+    "SHA256": "AC037E0E8D608797131DBE60431F6BA49A2ADA2BB202B2AAD027438E30B10769"
+  },
+  {
+    "Path": "resources\\audio\\potion.wav",
+    "SHA256": "9C86A40AC1603EC676836754BEC754955BA40AFFDC1A939A6E18BE31B99CF326"
+  },
+  {
+    "Path": "resources\\audio\\README.md",
+    "SHA256": "FEF2227584E5A66AA94DAB5B4FC7238387F9D04E5710419DDEFE361A9DFD6AC1"
+  },
+  {
+    "Path": "resources\\audio\\revolver-reload.wav",
+    "SHA256": "01D771AFD75126C5F7B4A4E851873F8A30B5B91AAA48882311ED8D199529AC71"
+  },
+  {
+    "Path": "resources\\audio\\revolver.wav",
+    "SHA256": "D7C20212E46B460D4C57CCB8CA1E577E1A98DB26209454F43B52BB6DA2C2FF7C"
+  },
+  {
+    "Path": "resources\\audio\\rifle.wav",
+    "SHA256": "52CDF448BD56DAE930A837F873FBDC43F13F12305369EAFF956D74700469FD18"
+  },
+  {
+    "Path": "resources\\audio\\sell.wav",
+    "SHA256": "91243F31F555496601FCD1DB8D71BBD242EABFA5E7ED2ABB6DC1EA5506D501DA"
+  },
+  {
+    "Path": "resources\\audio\\step.wav",
+    "SHA256": "495DE91D360FBC33B5B71AB3676783B692CA08E1FF3A7EAA2DD2325B4BD8DB34"
+  },
+  {
+    "Path": "resources\\audio\\surge.wav",
+    "SHA256": "3CE4179F23C1AC06601ADDF3F4A61F1356C218E1DCA160D63664E3634596AD63"
+  },
+  {
+    "Path": "resources\\audio\\sword.wav",
+    "SHA256": "718CE87A404109AB1E01F4BFAE2E9E2FD748127AB763D4A2B07CC4FE791C4E74"
+  },
+  {
+    "Path": "resources\\audio\\ui-click.wav",
+    "SHA256": "2812424D2E6DDA173BFB4FB86C2F3B685C9EBBC53A92F78CB77A41F583A3EEEE"
+  },
+  {
+    "Path": "resources\\audio\\ui-equip.wav",
+    "SHA256": "4733E452EC300F4F83C0649B49FC37DE2B4EA19698FCF35467F2FD421398FC12"
+  },
+  {
+    "Path": "resources\\audio\\ui-inventory.wav",
+    "SHA256": "2A18F77ABA13FFA5FD03E065347631691B73518C1A7B6B62A791E9D609FAE354"
+  },
+  {
+    "Path": "resources\\audio\\ui-skill.wav",
+    "SHA256": "D5B908F61191CD4CC9DD34588BE77116EE0AA9AF4211BC7090200B1B25441AD5"
+  },
+  {
+    "Path": "resources\\audio\\ui-unequip.wav",
+    "SHA256": "02D764DE0855C20EE544A0C0C01C125D8E9A6B06253623039D6FE67EB517CFEF"
+  },
+  {
+    "Path": "resources\\audio\\victory.wav",
+    "SHA256": "D0F570A5FE46BD94B00F7AF445CEDE37BBCD19EBC5E0AD7E20F2A92B41D9CACC"
+  },
+  {
+    "Path": "resources\\fonts\\OFL-PixelifySans.txt",
+    "SHA256": "921BA087E40693958A9B2519D489B8872A894A6F5B1A9BFAE37639146C1EFFE9"
+  },
+  {
+    "Path": "resources\\fonts\\PixelifySans.ttf",
+    "SHA256": "9BA86CD010A4DE309D263CEFF8E8044092C9DB7EFDA869620CB9FF1C4389E8A5"
+  }
+]

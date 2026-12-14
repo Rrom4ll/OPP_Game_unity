@@ -1,0 +1,6 @@
+BossBiomeTradeGenTests: 172 assertions passed.
+ClassAccessoryRangedTests: 3045 assertions passed.
+CoreRuleAndTurnTests: 163 assertions passed.
+EndlessAndBossDeepTests: 1186 assertions passed.
+RewardChestInventoryTests: 342 assertions passed.
+Native regression: 5 suites, 4908 successful assertions, 0 failed suites.
